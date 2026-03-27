@@ -7,7 +7,10 @@ Systemically delivered BBB shuttle siRNA-Cy5 signal was quantified within vascul
 - **EEA1+** (early endosomes)
 - **RAB11+** (recycling endosomes)
 - **LAMP1+** (lysosomes)
+  
 Signal intensity was measured from IN Carta object-level outputs and aggregated to **per-well (per-animal) values**, normalized to the naive group (Group A), and visualized over time.
+
+---
 
 ## Figure Reference ##
 
@@ -17,6 +20,13 @@ Signal intensity was measured from IN Carta object-level outputs and aggregated 
   - Mean siRNA-Cy5 intensity in EEA1+, RAB11+, and LAMP1+ compartments
   - LOESS-smoothed mean ± SD
   - Each point represents one animal (well-level aggregation)
+
+---
+
+## Data Availability ##
+The full Imaging dataset is avaialble on Zenodo:
+https://doi.org/10.5281/zenodo.19263925
+Download and unzip into project_dir
 
 ---
 
